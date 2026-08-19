@@ -1,1 +1,32 @@
-/*  your css code here. If applicable */
+.container{
+	display:flex;
+	width:90vw;
+	gap:10px;
+}
+
+.panel{
+	height:80vh;
+	flex:0.5;
+	background-size:cover;
+	background-position:center;
+	border-radius:20px;
+	position:relative;
+	cursor:pointer;
+	transition:flex 0.7 ease-in;
+}
+
+.panel.active{
+	flex:5;
+}
+
+.img-text{
+	position:absolute;
+	bottom:20px;
+	left:20px;
+	color:white;
+	opacity:0;
+}
+
+.panel.active .img-text{
+	opacity:1;
+}
